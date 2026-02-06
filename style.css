@@ -1,0 +1,94 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; font-family: Arial, sans-serif; background: #f6f7fb; }
+
+.topbar{
+  position: sticky; top: 0;
+  background: #111; color: #fff;
+  padding: 14px 16px;
+}
+
+.container{
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.form{
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+input{
+  padding: 14px 12px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  outline: none;
+}
+
+button{
+  padding: 14px 14px;
+  border: 0;
+  border-radius: 14px;
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+}
+
+button:active{ transform: scale(0.98); }
+
+.row{
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  margin: 12px 2px 6px;
+  gap: 12px;
+}
+
+.ghost{
+  background: transparent;
+  color: #111;
+  border: 1px solid #ddd;
+}
+
+.muted{ color:#666; font-size: 13px; }
+
+.list{
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.item{
+  background: #fff;
+  border: 1px solid #e7e7e7;
+  border-radius: 16px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.item input[type="checkbox"]{
+  width: 20px; height: 20px;
+}
+
+.text{
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.done .text{
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete{
+  background: #ffefef;
+  color: #b10000;
+}

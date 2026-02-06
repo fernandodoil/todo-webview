@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>To-Do</h1>
+  </header>
+
+  <main class="container">
+    <form id="todoForm" class="form">
+      <input
+        id="todoInput"
+        type="text"
+        placeholder="Tulis tugas…"
+        autocomplete="off"
+        maxlength="80"
+        required
+      />
+      <button type="submit">Tambah</button>
+    </form>
+
+    <div class="row">
+      <button id="clearDone" class="ghost" type="button">Hapus yang selesai</button>
+      <span id="counter" class="muted">0 tugas</span>
+    </div>
+
+    <ul id="todoList" class="list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
